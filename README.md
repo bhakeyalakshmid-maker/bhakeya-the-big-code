@@ -16,49 +16,29 @@
 - **Score:** **4 / 4** (programming fundamentals, data types, conditions, problem-solving logic).
 - Full record: [baseline_results/domain2_baseline_assessment.md](baseline_results/domain2_baseline_assessment.md)
 
-## Folder Structure
+## Repository Structure
 ```text
 bhakeya-the-big-code/
-├── README.md
-├── .gitignore
-├── setup_verification.md
-├── week1_learning_report.md
 ├── baseline_results/
 │   └── domain2_baseline_assessment.md
-├── practice/
-│   └── variables_io_practice.py
-├── exercises/
+├── programming_exercises/
+│   ├── setup_verification.md
+│   ├── variables_io_practice.py
 │   └── week1_conditional_loop_exercises.py
-├── logs/
-│   └── week1_learning_log.md
-└── evidence/
-    └── domain-2-the-big-code/
-        ├── README.md
-        └── test_outputs.txt
+└── README.md
 ```
 
-## Setup & How to Run
+## How to Run
 Verified tools on this machine: **Python 3.15.0**, **Git 2.56.1.windows.2**, **VS Code 1.151.1**.
 
 ```powershell
-# Run variables, types, and operator practice
-& "C:\Users\ELCOT\AppData\Local\Python\bin\python.exe" practice\variables_io_practice.py
-
-# Run the five conditional & loop exercises
-& "C:\Users\ELCOT\AppData\Local\Python\bin\python.exe" exercises\week1_conditional_loop_exercises.py
+python programming_exercises/variables_io_practice.py
+python programming_exercises/week1_conditional_loop_exercises.py
 ```
-
-## Completed Activities
-- [x] Verified IDE, Python runtime, and Git installation (`setup_verification.md`)
-- [x] Recorded Domain 2 baseline assessment (`4 / 4`)
-- [x] Created `practice/variables_io_practice.py`
-- [x] Solved and tested 5 conditional/loop exercises
-- [x] Prepared `week1_learning_report.md`, `logs/week1_learning_log.md`, and `evidence/` checklist
-- [x] Created and published GitHub repository (`bhakeya-the-big-code`)
-- [ ] Add genuine screenshots to `evidence/domain-2-the-big-code/`
+*(On Windows, if `python` opens the Microsoft Store alias, run with `C:\Users\ELCOT\AppData\Local\Python\bin\python.exe` instead.)*
 
 ## Security Note
 No passwords, API keys, OTPs, or GitHub tokens are stored in this repository.
 
 ## Assistance Disclosure
-AI assistance was used to structure project folders, write starter Python files, format documentation, and run local verification checks.
+AI assistance was used to structure repository files, write starter Python scripts, format documentation, and run local verification checks.
