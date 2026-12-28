@@ -1,0 +1,44 @@
+﻿=== Syntax check (py_compile) ===
+py_compile: OK
+
+=== Tool versions ===
+Python 3.15.0
+git version 2.56.1.windows.2
+VS Code: 1.151.1
+
+=== Run practice\variables_io_practice.py ===
+=== Basic Data Types ===
+int   : count       = 42 (int)
+float : pi_approx   = 3.14 (float)
+bool  : is_active   = True (bool)
+str   : course_name = 'B.E. CSE' (str)
+
+=== Assignment (=) vs Equality (==) ===
+After x = 5, x == 5 is True
+After x = 5, x == 10 is False
+
+=== Input/Output Example (Simulated Input) ===
+Raw string score : '88' (str)
+Integer score    : 88 (int)
+Passed (>= 50)?  : True
+
+=== Run exercises\week1_conditional_loop_exercises.py ===
+=== Domain 2: Week 1 Conditional & Loop Exercises ===
+
+Exercise 1 - Number Sign Check:
+  10 is Positive
+  -4 is Negative
+  0 is Zero
+
+Exercise 2 - Find Largest Number:
+  Largest in [4, 9, 2, 7] = 9
+
+Exercise 3 - FizzBuzz (1 to 15):
+  1, 2, Fizz, 4, Buzz, Fizz, 7, 8, Fizz, Buzz, 11, Fizz, 13, 14, FizzBuzz
+
+Exercise 4 - Factorial (while loop):
+  0! = 1
+  5! = 120
+
+Exercise 5 - Count Even Numbers:
+  Even numbers in [3, 4, 8, 11, 16, 21] = 3
